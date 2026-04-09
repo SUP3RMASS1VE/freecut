@@ -17,8 +17,13 @@ module.exports = {
           icon: "fa-solid fa-globe",
           text: "Open Web UI",
           href: local.url,
-          target: "_blank",
-          default: true
+          default: true,
+          inject: [{
+            src: "extension.js",
+            world: "main",
+            when: "start",
+            frame: "self"
+          }]
         }]
       } else {
         return [{
